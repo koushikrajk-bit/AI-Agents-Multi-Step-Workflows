@@ -1,0 +1,53 @@
+
+{
+    "Acme": {
+        "news": "Acme is expanding its AI business.",
+        "products": "Cloud software and AI solutions.",
+        "pain_points": "Needs more qualified customer leads."
+    },
+    "TechNova": {
+        "news": "TechNova launched a new software platform.",
+        "products": "Enterprise software and automation.",
+        "pain_points": "Needs faster business operations."
+    },
+    "CloudWorks": {
+        "news": "CloudWorks expanded its cloud services.",
+        "products": "Cloud hosting and infrastructure.",
+        "pain_points": "Needs better cloud cost management."
+    },
+    "DataPro": {
+        "news": "DataPro introduced analytics services.",
+        "products": "Business intelligence and analytics.",
+        "pain_points": "Needs improved data integration."
+    },
+    "InnovateX": {
+        "news": "InnovateX is developing new digital products.",
+        "products": "Software development solutions.",
+        "pain_points": "Needs more qualified sales leads."
+    },
+    "BrightTech": {
+        "news": "BrightTech is growing its technology services.",
+        "products": "IT consulting and software.",
+        "pain_points": "Needs better customer engagement."
+    },
+    "FutureAI": {
+        "news": "FutureAI is investing in AI development.",
+        "products": "AI automation and machine learning.",
+        "pain_points": "Needs scalable AI infrastructure."
+    },
+    "SmartCloud": {
+        "news": "SmartCloud launched cloud management features.",
+        "products": "Cloud management software.",
+        "pain_points": "Needs improved customer acquisition."
+    },
+    "NextGen": {
+        "news": "NextGen is expanding its technology portfolio.",
+        "products": "Technology consulting.",
+        "pain_points": "Needs stronger sales operations."
+    },
+    "DigitalEdge": {
+        "news": "DigitalEdge is expanding IT services.",
+        "products": "IT support and digital transformation.",
+        "pain_points": "Needs improved workflow automation."
+    }
+}

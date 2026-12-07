@@ -1,0 +1,11 @@
+company,contact_name,email,industry,size
+Acme,John Smith,john@acme.com,Technology,Large
+TechNova,Sarah Lee,sarah@technova.com,Software,Medium
+CloudWorks,David Brown,david@cloudworks.com,Technology,Large
+DataPro,Emily Davis,emily@datapro.com,Analytics,Medium
+InnovateX,Michael Wilson,michael@innovatex.com,Software,Small
+BrightTech,Anna Taylor,anna@brighttech.com,Technology,Medium
+FutureAI,James Martin,james@futureai.com,Artificial Intelligence,Large
+SmartCloud,Lisa Anderson,lisa@smartcloud.com,Cloud Computing,Small
+NextGen,Robert Thomas,invalid-email,Technology,Medium
+DigitalEdge,Emma White,emma@digitaledge.com,IT Services,Large

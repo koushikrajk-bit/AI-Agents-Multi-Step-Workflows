@@ -1,0 +1,47 @@
+[
+    {
+        "agent": "company_news",
+        "status": "success",
+        "output": "Acme is expanding its AI business."
+    },
+    {
+        "agent": "products",
+        "status": "success",
+        "output": "Acme provides cloud software and AI solutions."
+    },
+    {
+        "agent": "leadership",
+        "status": "success",
+        "output": "Acme leadership focuses on digital transformation."
+    },
+    {
+        "agent": "company_news",
+        "status": "success",
+        "output": "Acme is expanding its AI business."
+    },
+    {
+        "agent": "products",
+        "status": "success",
+        "output": "Acme provides cloud software and AI solutions."
+    },
+    {
+        "agent": "leadership",
+        "status": "success",
+        "output": "Acme leadership focuses on digital transformation."
+    },
+    {
+        "agent": "company_news",
+        "status": "failed",
+        "output": "Company news service unavailable"
+    },
+    {
+        "agent": "products",
+        "status": "success",
+        "output": "Acme provides cloud software and AI solutions."
+    },
+    {
+        "agent": "leadership",
+        "status": "success",
+        "output": "Acme leadership focuses on digital transformation."
+    }
+]
