@@ -1,0 +1,25 @@
+
+MOCK EMAIL SENT
+================================
+Company: Green Energy
+Contact: David
+Subject: Exploring opportunities with Green Energy
+
+Hi David,
+
+I came across this update: Green Energy is expanding its business.
+
+I also noticed that Green Energy provides industry-related solutions.
+
+This could be relevant because Potential interest in business automation.
+
+Our team helps businesses streamline workflows and improve operational efficiency.
+
+Would you be available for a short conversation
+to explore whether we could help?
+
+Best regards,
+Sales Team
+
+Run ID: run_2026_001
+================================

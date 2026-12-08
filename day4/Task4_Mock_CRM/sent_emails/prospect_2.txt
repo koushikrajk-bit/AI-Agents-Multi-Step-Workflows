@@ -1,0 +1,25 @@
+
+MOCK EMAIL SENT
+================================
+Company: Bright Solutions
+Contact: Sarah
+Subject: Exploring opportunities with Bright Solutions
+
+Hi Sarah,
+
+I came across this update: Bright Solutions is expanding its business.
+
+I also noticed that Bright Solutions provides industry-related solutions.
+
+This could be relevant because Potential interest in business automation.
+
+Our team helps businesses streamline workflows and improve operational efficiency.
+
+Would you be available for a short conversation
+to explore whether we could help?
+
+Best regards,
+Sales Team
+
+Run ID: run_2026_001
+================================

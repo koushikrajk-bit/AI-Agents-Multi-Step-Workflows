@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit and Approve Email</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 30px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        textarea {
+            line-height: 1.5;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        button, a {
+            display: inline-block;
+            padding: 11px 18px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button {
+            background: #198754;
+        }
+
+        a {
+            background: #6c757d;
+            margin-left: 8px;
+        }
+
+        .info {
+            background: #eef5ff;
+            padding: 12px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .flash {
+            background: #fff3cd;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Edit and Approve Email</h1>
+
+    <div class="info">
+        <strong>Company:</strong> {{ draft.company }}<br>
+        <strong>Contact:</strong> {{ draft.contact_name }}<br>
+        <strong>Industry:</strong> {{ draft.industry }}
+    </div>
+
+    {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+            <div class="flash">{{ message }}</div>
+        {% endfor %}
+    {% endwith %}
+
+    <form method="POST">
+
+        <label>Email Subject</label>
+        <input
+            type="text"
+            name="subject"
+            value="{{ draft.subject }}"
+            required
+        >
+
+        <label>Email Body</label>
+        <textarea name="body" rows="12" required>{{ draft.body }}</textarea>
+
+        <label>Reviewer Name</label>
+        <input
+            type="text"
+            name="reviewer"
+            value="Reviewer"
+            required
+        >
+
+        <label>Editing / Approval Reason</label>
+        <textarea
+            name="reason"
+            rows="3"
+            placeholder="Explain what you changed or why you approved this email"
+        ></textarea>
+
+        <button type="submit">Save Changes and Approve</button>
+
+        <a href="{{ url_for('index') }}">Cancel</a>
+
+    </form>
+
+</div>
+
+</body>
+</html>

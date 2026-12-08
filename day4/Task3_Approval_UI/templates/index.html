@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Outreach - Draft Approval</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 25px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h1 {
+            color: #183153;
+        }
+
+        .draft-card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        .research {
+            background: #eef5ff;
+            padding: 12px;
+            border-radius: 6px;
+            margin: 12px 0;
+            line-height: 1.5;
+        }
+
+        .email-body {
+            white-space: pre-wrap;
+            background: #fafafa;
+            border: 1px solid #eee;
+            padding: 15px;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            margin: 7px 0 12px;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+        }
+
+        button, .edit-button {
+            display: inline-block;
+            padding: 10px 16px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+            margin: 5px 5px 5px 0;
+        }
+
+        .approve { background: #198754; }
+        .reject { background: #dc3545; }
+        .edit-button { background: #0d6efd; }
+
+        .flash {
+            background: #fff3cd;
+            border: 1px solid #ffecb5;
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        .empty {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        h3 {
+            margin-bottom: 7px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>Sales Outreach - Draft Approval Dashboard</h1>
+    <p>Review research and email drafts before approving or rejecting them.</p>
+
+    {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+            <div class="flash">{{ message }}</div>
+        {% endfor %}
+    {% endwith %}
+
+    <h2>Pending Drafts ({{ drafts|length }})</h2>
+
+    {% if drafts %}
+        {% for draft in drafts %}
+            <div class="draft-card">
+
+                <h2>{{ draft.company }}</h2>
+                <p><strong>Contact:</strong> {{ draft.contact_name }}</p>
+                <p><strong>Industry:</strong> {{ draft.industry }}</p>
+
+                <h3>Research Summary</h3>
+                <div class="research">
+                    {{ draft.research_summary or "No research available for this prospect." }}
+                </div>
+
+                <h3>Email Subject</h3>
+                <p>{{ draft.subject }}</p>
+
+                <h3>Email Body</h3>
+                <div class="email-body">{{ draft.body }}</div>
+
+                <hr>
+
+                <form action="{{ url_for('approve', draft_id=draft.id) }}"
+                      method="POST">
+                    <label>Reviewer name</label>
+                    <input type="text" name="reviewer"
+                           placeholder="Enter reviewer name"
+                           value="Reviewer">
+                    <button class="approve" type="submit">
+                        Approve
+                    </button>
+                </form>
+
+                <a class="edit-button"
+                   href="{{ url_for('edit', draft_id=draft.id) }}">
+                    Edit and Approve
+                </a>
+
+                <form action="{{ url_for('reject', draft_id=draft.id) }}"
+                      method="POST">
+                    <label>Reviewer name</label>
+                    <input type="text" name="reviewer"
+                           placeholder="Enter reviewer name"
+                           value="Reviewer">
+
+                    <label>Rejection reason</label>
+                    <textarea name="reason" rows="2"
+                              placeholder="Enter reason for rejection"
+                              required></textarea>
+
+                    <button class="reject" type="submit">
+                        Reject
+                    </button>
+                </form>
+
+            </div>
+        {% endfor %}
+    {% else %}
+        <div class="empty">
+            <h3>No pending drafts</h3>
+            <p>All drafts have been reviewed.</p>
+        </div>
+    {% endif %}
+
+</div>
+</body>
+</html>
