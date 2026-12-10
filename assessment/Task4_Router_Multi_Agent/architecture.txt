@@ -1,0 +1,6 @@
+1. The orchestrator receives the customer request.
+2. The router identifies the request type.
+3. The refund agent handles refund-related requests.
+4. The order-status agent handles order tracking requests.
+5. The general-info agent handles general questions.
+6. Parallel sub-agents execute independent tasks, and the orchestrator combines their results. This design is useful when tasks can be separated and benefit from specialization.
